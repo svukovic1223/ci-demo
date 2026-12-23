@@ -34,4 +34,18 @@ public class CalculatorServiceTests
             _calculator.Divide(10, 0));
        
     }
+
+    [Fact]
+    public void Multiplay_ReturnsCorrect()
+    {
+        var result = _calculator.Multiplay(3, 4);
+        Assert.Equal(12, result);
+    }
+
+    [Fact]
+    public void Multiplay_ByZero_ReturnsCorrect()
+    {
+        var result = _calculator.Multiplay(5, 0);
+        Assert.Equal(0, result);
+    }
 }

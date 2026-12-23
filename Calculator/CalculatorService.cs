@@ -22,5 +22,12 @@ namespace Calculator
         {
             return a / b; // namerno bez provere nule
         }
+
+        public int Multiplay(int a, int b)
+        {
+            return a * b; 
+        }
+
+
     }
 }
