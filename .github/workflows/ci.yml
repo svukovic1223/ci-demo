@@ -45,7 +45,7 @@ jobs:
         run: dotnet restore
 
       - name: Test
-        run: dotnet test --no-build
+        run: dotnet test
 
 
 
