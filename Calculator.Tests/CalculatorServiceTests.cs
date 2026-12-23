@@ -48,4 +48,11 @@ public class CalculatorServiceTests
         var result = _calculator.Multiplay(5, 0);
         Assert.Equal(0, result);
     }
+
+    [Fact]
+    public void Max_ReturnsCorrect()
+    {
+        var result = _calculator.Max(3, 7);
+        Assert.Equal(7, result);
+    }
 }
