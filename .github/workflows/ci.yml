@@ -16,10 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/chechout@v7
+        uses: actions/chechout@v6
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v7
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "8.x"
 
