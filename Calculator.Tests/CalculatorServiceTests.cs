@@ -39,7 +39,7 @@ public class CalculatorServiceTests
     public void Multiplay_ReturnsCorrect()
     {
         var result = _calculator.Multiplay(3, 4);
-        Assert.Equal(12, result);
+        Assert.Equal(1, result); // pogresno
     }
 
     [Fact]
